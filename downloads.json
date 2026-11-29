@@ -1,0 +1,19 @@
+{
+  "version": "0.0.23",
+  "publishedAt": "2026-11-29T14:41:41.436Z",
+  "githubRelease": "https://github.com/01Tuner/lumen-books-downloads/releases/tag/v0.0.23",
+  "updateFeedBaseUrl": "https://github.com/01Tuner/lumen-books-downloads/releases/download/v0.0.23/",
+  "mac": null,
+  "windows": {
+    "fileName": "Lumen-Books-v0.0.23-windows-x64.exe",
+    "url": "https://github.com/01Tuner/lumen-books-downloads/releases/download/v0.0.23/Lumen-Books-v0.0.23-windows-x64.exe",
+    "size": 126257220,
+    "sha256": "248d1f4e7899d8441d8919b293477880f654937c0cde3f3bd4a8e9231cde0cad",
+    "authenticodeSigned": false
+  },
+  "linux": null,
+  "signature": {
+    "keyId": "updates-20261010",
+    "value": "7NfGQs-gOwWayCi2sEk25is1tVuaG8a6EuWgjn0NjCT-6YXangj4TdeRiIeESdBrAbe3QxNntWSjWNV3ZOiiBA"
+  }
+}

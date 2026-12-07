@@ -1,19 +1,19 @@
 {
-  "version": "0.0.30",
-  "publishedAt": "2026-12-07T17:40:47.525Z",
-  "githubRelease": "https://github.com/01Tuner/lumen-books-downloads/releases/tag/v0.0.30",
-  "updateFeedBaseUrl": "https://github.com/01Tuner/lumen-books-downloads/releases/download/v0.0.30/",
+  "version": "0.0.31",
+  "publishedAt": "2026-12-07T18:46:45.495Z",
+  "githubRelease": "https://github.com/01Tuner/lumen-books-downloads/releases/tag/v0.0.31",
+  "updateFeedBaseUrl": "https://github.com/01Tuner/lumen-books-downloads/releases/download/v0.0.31/",
   "mac": null,
   "windows": {
-    "fileName": "Lumen-Books-v0.0.30-windows-x64.exe",
-    "url": "https://github.com/01Tuner/lumen-books-downloads/releases/download/v0.0.30/Lumen-Books-v0.0.30-windows-x64.exe",
-    "size": 127592209,
-    "sha256": "b966926b7355b71e39ded6f45ee1be773537c5e830e05e27c5096c83714441bb",
+    "fileName": "Lumen-Books-v0.0.31-windows-x64.exe",
+    "url": "https://github.com/01Tuner/lumen-books-downloads/releases/download/v0.0.31/Lumen-Books-v0.0.31-windows-x64.exe",
+    "size": 127599516,
+    "sha256": "20ce9f93de7ffa08acea9d738d450ae66a18d3596cc063757828465c4b57f99f",
     "authenticodeSigned": false
   },
   "linux": null,
   "signature": {
     "keyId": "updates-20261010",
-    "value": "hlokNZOb7Vr07kV04dDqtmr0Yh3g9JbQ3nUTV2sJRA5JL3sxXrPdrSqqh58lA2Phegy108S80nkvmQQYj07iAg"
+    "value": "asvHH0a4oyopOmPxOCcyICUGpsJTr21Wtr-W44YSWapHz_Nr_avYOXgNHqgMhNOYsnUrW9hqA8ZVDr4ZeQwoBw"
   }
 }

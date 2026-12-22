@@ -1,23 +1,17 @@
 {
-  "version": "0.2.0",
-  "bundleVersion": "0.2.0-ota.1797955151435",
-  "minBinaryVersion": "0.2.0",
-  "maxBinaryVersion": "0.2.0",
-  "publishedAt": "2026-12-22T15:59:53.109Z",
-  "bundleUrl": "https://github.com/01Tuner/lumen-books-downloads/releases/download/ota-0.2.0-ota.1797955151435/bundle-0.2.0-ota.1797955151435.zip",
-  "sha256": "85055e2f8ef1170d2ec522781e99dcfdd41574fb97bf7fe59dc924908381fdde",
-  "size": 5991411,
-  "releaseNotes": "Improvements and fixes for Kenzly v0.2.0.",
+  "version": "0.4.0",
+  "bundleVersion": "0.4.0",
+  "minBinaryVersion": "0.4.0",
+  "maxBinaryVersion": "0.4.0",
+  "publishedAt": "2026-12-22T17:25:27.491Z",
+  "bundleUrl": "https://github.com/01Tuner/lumen-books-downloads/releases/download/ota-0.4.0/bundle-0.4.0.zip",
+  "sha256": "f396b99aee6266866e88664c6a4cc32a7120213d394df092e6974cf6a06edab6",
+  "size": 5027611,
+  "releaseNotes": "Improvements and fixes for Kenzly v0.4.0.",
   "mandatory": false,
-  "requiresRestart": true,
-  "runtimeVersion": 1,
+  "requiresRestart": false,
   "fileHashes": {
-    "bundle.json": "d250c1ddd0f1c5643ab67451a36dbeb8925676ab70790e5eccf0c434225f0820",
-    "runtime/companionDragIcon.png": "774ba0030a3503758c3039c7df10c7c80148ebf33877d9d1308b33bf21bdaa08",
-    "runtime/companionPdfPanel.html": "3836684cb0fbe87e3b23fee563344b039934284ca1e7fc16440ecf0e1ee43dd1",
-    "runtime/main/companionPdfPanelPreload.js": "b164a6b81bcd597e7aeb27678b47163d9b1d4469169911d0b7ac88a2240c90eb",
-    "runtime/main/preload.js": "cbe24c32a57e5fc512d0bbbcb98e94ec6e4096d478311eb06d752c766c0ad746",
-    "runtime/main.js": "d1ed431b8a97be2ebba9d369218d9835a0231af10f5840da5ce2f4604261b078",
+    "bundle.json": "a92c965659ba2ef1fb37aec0c5185438ff0241bbdbbb718b0c71bb5f54763c6c",
     "schemas/app/Account.json": "11ec72b97cac31e6a984127bca7c0a227a39a4f8c6c27b03a0ba8973fa4959ab",
     "schemas/app/AccountingLedgerEntry.json": "b7e91122162874c48d73c19f1c2c7213ed56e0fea7cad7cbabfdf1860a81b2f1",
     "schemas/app/AccountingSettings.json": "3092e03b4422ec0472383dcfe411020679fe0b0335e7f04a0e7ff056a134a185",
@@ -378,6 +372,6 @@
   },
   "signature": {
     "keyId": "updates-20261010",
-    "value": "oTPqs96Iq-rOmaDXvtTrJnT9F8w2W0eqxmMCrZBaDIqIeadCWiIIaBkT9qkAFkpdE5uf-uAN1MrsbNbWX-xCCA"
+    "value": "dPtpjf-cYAbshdfBYh8f0Vq-A92bwHwtdnNAr0emD6cWLFZc0AoAdTYcqfYH_W7oSrSCglBrfc6rgcn8mqAoAQ"
   }
 }

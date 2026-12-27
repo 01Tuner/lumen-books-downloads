@@ -1,19 +1,19 @@
 {
-  "version": "0.9.0",
-  "publishedAt": "2026-12-26T12:05:10.281Z",
-  "githubRelease": "https://github.com/01Tuner/lumen-books-downloads/releases/tag/v0.9.0",
-  "updateFeedBaseUrl": "https://github.com/01Tuner/lumen-books-downloads/releases/download/v0.9.0/",
+  "version": "0.11.0",
+  "publishedAt": "2026-12-27T10:28:36.273Z",
+  "githubRelease": "https://github.com/01Tuner/lumen-books-downloads/releases/tag/v0.11.0",
+  "updateFeedBaseUrl": "https://github.com/01Tuner/lumen-books-downloads/releases/download/v0.11.0/",
   "mac": null,
   "windows": {
-    "fileName": "Kenzly-v0.9.0-windows-x64.exe",
-    "url": "https://github.com/01Tuner/lumen-books-downloads/releases/download/v0.9.0/Kenzly-v0.9.0-windows-x64.exe",
-    "size": 129815753,
-    "sha256": "d825dd0e9e95e55283212b8cf495e2741e815a4ea64b4f02d8e52ba9be25e4cd",
+    "fileName": "Kenzly-v0.11.0-windows-x64.exe",
+    "url": "https://github.com/01Tuner/lumen-books-downloads/releases/download/v0.11.0/Kenzly-v0.11.0-windows-x64.exe",
+    "size": 129819405,
+    "sha256": "ed42cbcb2b388d82a959533e46a0a5d0aa57dc6697a2296714772499c32b9d06",
     "authenticodeSigned": false
   },
   "linux": null,
   "signature": {
     "keyId": "updates-20261010",
-    "value": "FGch0C1lqsKMBDi9dSJFom1jA2M6B-g8HwMNrZJ7CamO00brnd_aeiWpfFTD5U7ilgq-XwqlIKwleZH9J_bzBA"
+    "value": "mJhQliv8VwI1EDL5uaIRffH2wN6wMmzWMmvH7mE-OxLChWHoflR1lxJCcOQkWrb117s-GrYLjJRamlJfSQbNCg"
   }
 }

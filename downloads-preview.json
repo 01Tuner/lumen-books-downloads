@@ -1,20 +1,20 @@
 {
   "channel": "preview",
-  "version": "0.11.1",
-  "publishedAt": "2026-12-28T18:40:28.046Z",
-  "githubRelease": "https://github.com/01Tuner/lumen-books-downloads/releases/tag/preview-v0.11.1",
-  "updateFeedBaseUrl": "https://github.com/01Tuner/lumen-books-downloads/releases/download/preview-v0.11.1/",
+  "version": "0.11.2",
+  "publishedAt": "2026-12-28T18:57:16.063Z",
+  "githubRelease": "https://github.com/01Tuner/lumen-books-downloads/releases/tag/preview-v0.11.2",
+  "updateFeedBaseUrl": "https://github.com/01Tuner/lumen-books-downloads/releases/download/preview-v0.11.2/",
   "mac": null,
   "windows": {
-    "fileName": "Kenzly-Preview-v0.11.1-windows-x64.exe",
-    "url": "https://github.com/01Tuner/lumen-books-downloads/releases/download/preview-v0.11.1/Kenzly-Preview-v0.11.1-windows-x64.exe",
-    "size": 129846554,
-    "sha256": "371d76af52653e6b2c092e879dfd0fde16384121b3f96d68cd42a8651cb4adae",
+    "fileName": "Kenzly-Preview-v0.11.2-windows-x64.exe",
+    "url": "https://github.com/01Tuner/lumen-books-downloads/releases/download/preview-v0.11.2/Kenzly-Preview-v0.11.2-windows-x64.exe",
+    "size": 129849304,
+    "sha256": "ecf2ff7276dcce086bd53d412a2d2a74e74ec874d8c79d99688842d6c7f3d15b",
     "authenticodeSigned": false
   },
   "linux": null,
   "signature": {
     "keyId": "updates-20261010",
-    "value": "FCiSnGlTtuM064H0vUBO6t2G0leRH5lbAcz6VtlSqgSTcuqwBaJVhyemzv_oIgSRpKrF-4LzABQ2dyR6uEUeCg"
+    "value": "m66411Tl07GCh_zpfpjtb6didUDrbitGV81R4fEdbGHwmFQLNzvG2bKc_Z_Lnmjrpc9P1KmnueLFNCz2gy3zDg"
   }
 }
